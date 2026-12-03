@@ -16,8 +16,8 @@ One editorial front page, drawn in code, that sums up Thursday 3 December 2026:
 |---|---|---|
 | Warren Buffett dies at 96 | The "Oracle of Omaha" who built Berkshire Hathaway into a $1.2 trillion empire died on 1 December, aged 96 | Berkshire Hathaway statement, 1 Dec 2026; WSJ, CNN, AP |
 | Kim Jong Un in Beijing | North Korea's Kim arrives in Beijing for his first state visit to China in 15 years; Xi pledges closer ties | Reuters world news summary, 3 Dec 2026 |
-| 224 dead at sea | A migrant boat from Senegal capsizes off Mauritania: 224 of the 395 people aboard dead, 171 survive | Reuters, 1 Dec 2026; BBC; IOM, 2 Dec 2026 |
-| Parliament grows to 850 | Lok Sabha passes the Delimitation Bill: 850 seats, a third reserved for women | Lok Sabha proceedings, 2–3 Dec 2026 |
+| 224 dead at sea | A migrant boat from Senegal capsizes off Mauritania: officials say 224 of the 395 aboard are dead; 171 survive | Reuters, 1 Dec 2026; BBC; IOM, 2 Dec 2026 |
+| Parliament grows to 850 | Lok Sabha passes the Delimitation Bill: 850 seats, a third reserved for women | Lok Sabha proceedings, 1 Dec 2026 |
 | Also today | Trump seeks a $1.5T military budget; the US House votes to release Epstein files | Reporting of 3 Dec 2026 |
 
 Every fact on the page was checked against real reporting before drawing; nothing is invented. Events are those that happened or were first reported on 1–3 December 2026, as covered on 3 December.
